@@ -4,12 +4,6 @@ Xi He (31159214)
 Yuxuan Cao (33706506)
 Zehao Du (34400486)
 
-There is a problem with push name
-In the push records, "何熙" and JamesHe2001 are the same person, both are Xi he
-cookietian72 is Tianchang li
-ycao0070 is Yuxuan Cao
-Zehao Du is Zehao Du
-
 ## Overview
 
 This Android fitness application is designed to help users maintain healthy workout habits by offering features such as workout tracking, fitness data management, and gym location search. The app provides an intuitive and visually appealing interface using Jetpack Compose and follows Material 3 design guidelines.
